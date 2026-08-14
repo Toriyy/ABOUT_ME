@@ -39,12 +39,3 @@ I also plan to build personal projects and explore different areas of technology
 📸 Instagram: @Toriii_yy
 💼 LinkedIn: coming soon
 
-📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Toriyy&show_icons=true&hide_border=true&theme=transparent"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Toriyy&layout=compact&hide_border=true&theme=transparent"/>
-
-</div>

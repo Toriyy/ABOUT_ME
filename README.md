@@ -37,5 +37,5 @@ I also plan to build personal projects and explore different areas of technology
 📫 Contact
 
 📸 Instagram: @Toriii_yy
-💼 LinkedIn: coming soon
+💼 LinkedIn: [Vitória Ferreira Causso](https://www.linkedin.com/in/vit%C3%B3ria-ferreira-causso-0b17a442a/)
 
